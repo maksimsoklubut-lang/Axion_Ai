@@ -1,0 +1,2 @@
+af762d96a5494a750d23bdf8862a5312741ba2e057219b0ad195ee672d5830a6  Mobile-Harness-AI.apk
+ad858547753ba26bab284fe13708d956b42064cf5a69e2423fde9639aabf5128  Mobile-Harness-AI-source.zip
